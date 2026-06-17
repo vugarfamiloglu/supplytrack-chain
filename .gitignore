@@ -1,0 +1,29 @@
+# binaries
+*.exe
+*.exe~
+/supplytrack
+supplytrack
+
+# data & secrets
+data/
+.env
+*.vault-key
+
+# frontend
+web/node_modules/
+*.tsbuildinfo
+# note: web/dist IS committed — the Go binary embeds it via //go:embed.
+# Rebuild it with `cd web && npm run build` after changing the SPA.
+
+# os / editor / test artifacts
+*.log
+.DS_Store
+.vscode/
+.idea/
+.playwright-mcp/
+*_*.png
+*_*.jpeg
+st-*.png
+page-*.png
+console-*.log
+cookies.txt
